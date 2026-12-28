@@ -1,7 +1,7 @@
 /*
 Theme Name: 	   Corpiva
 Text Domain: 	   corpiva
-Version:            1.1.33
+Version:            1.1.34
 Tested up to:       7.2
 Requires at least:  4.7
 Requires PHP:       5.6
@@ -477,4 +477,8 @@ table.wc-block-cart-items .wc-block-cart-items__header th {
 
 .wp-block-comments .wp-block-column.has-background {
     padding: 1rem;
+}
+
+.wp-block-loginout a {
+    text-decoration: none;
 }
